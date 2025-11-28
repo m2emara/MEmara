@@ -37,15 +37,16 @@ Currently working as an **Assistant Professor in Electrical Engineering** with a
 
 ## 📫 Contact
 
-* **LinkedIn:** *(add link)*
-* **Email:** *(add email if you want)*
+* **LinkedIn:** *https://www.linkedin.com/in/me11/*
+* **Email:** *mohamed.emara@unifg.it*
 * **Location:** Italy
 
 ---
 
 ## 🌱 Currently Working On
 
-* Building a structured public portfolio of embedded projects
+* Designing and developing electromechanical actuators for aerospace applications
+* Contactless transfer from ECU to mobile apps through NFC 13.56-MHz based on ISO/IEC 15693
 * Publishing teaching materials and research tools for students
 
 ---
